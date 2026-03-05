@@ -81,7 +81,25 @@ function matriz() {
         [0, 0, 0],
         [0, 0, 0]
     ];
-tablero[0][0] = 1;
-tablero[1][1] = 1;
-alert(tablero)
+    tablero[0][0] = 1;
+    tablero[1][1] = 1;
+    alert(tablero)
+}
+
+function medico() {
+    let pacientes = ["Ana", "Betto"];
+    pacientes.push("Carlos", "Diana");
+    pacientes.shift();
+    pacientes.unshift("Sonia");
+
+    alert(`Quedan ${pacientes.length} y el siguiente es ${pacientes[1]}`)
+}
+
+function ejercicio() {
+    let caja = [
+        ["frutas", "verduras"],
+        [["manzana", "pera"], ["tomate", "lechuga"]]
+    ];
+
+    alert(`En la cansta hay ${caja[0][1]} y ${caja[1][1][1]}.`)
 }
