@@ -67,5 +67,21 @@ function traducirAcciones() {
 
 function limpiarDatos() {
     let inventario = ["Error", "Laptop", "Mouse", "Teclado", "Virus"]
+    inventario.shift();
+    inventario.pop();
+    inventario.unshift("Monitor")
+    alert(`${inventario.join(" - ")}`)
+}
 
+// Ejercicio 8
+
+function matriz() {
+    let tablero = [
+        [0, 0, 0],
+        [0, 0, 0],
+        [0, 0, 0]
+    ];
+tablero[0][0] = 1;
+tablero[1][1] = 1;
+alert(tablero)
 }
